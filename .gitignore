@@ -36,3 +36,6 @@ build/
 .claude/
 # Local overrides — contains secrets, never commit
 src/main/resources/application-local.properties
+
+# Claude Code worktrees
+.claude/worktrees/
